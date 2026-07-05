@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TrafficMagnetix | Scale Your Business with Meta Ads</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <script>
+        tailwind.config = {
+            theme: {
+                extend: {
+                    fontFamily: { sans: ['Manrope', 'sans-serif'] },
+                    colors: {
+                        navy: { primary: '#020F36', secondary: '#04184A', dark: '#010A26' },
+                        orange: { primary: '#FF7A00', hover: '#FF8F1F' }
+                    }
+                }
+            }
+        }
+    </script>
+    <style>
+        body { background-color: #F8FAFC; color: #020F36; overflow-x: hidden; }
+        .grid-overlay { background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px); background-size: 30px 30px; }
+        .glass { background: rgba(255, 255, 255, 0.03); backdrop-filter: blur(10px); border: 1px solid rgba(255, 255, 255, 0.1); }
+        .cursor-glow { position: fixed; width: 600px; height: 600px; background: radial-gradient(circle, rgba(255, 122, 0, 0.06) 0%, transparent 70%); border-radius: 50%; pointer-events: none; z-index: 0; transform: translate(-50%, -50%); transition: transform 0.1s ease-out; }
+        .card-hover:hover { transform: translateY(-10px); border-color: #FF7A00 !important; box-shadow: 0 20px 40px rgba(0,0,0,0.1); }
+        .reveal { opacity: 0; transform: translateY(30px); transition: all 0.8s ease-out; }
+        .reveal.active { opacity: 1; transform: translateY(0); }
+    </style>
+</head>
+<body class="font-sans antialiased text-navy-primary">
+
+    <div id="cursor-glow" class="cursor-glow"></div>
+
+    <section class="relative min-h-screen flex items-center overflow-hidden py-20 bg-navy-dark">
+        <div class="grid-overlay absolute inset-0 z-0 opacity-40"></div>
+        <div class="absolute inset-0 bg-gradient-to-br from-navy-primary/90 to-navy-dark/95"></div>
+        
+        <div class="max-w-7xl mx-auto px-6 relative z-10 grid lg:grid-cols-2 gap-12 items-center">
+            <div class="reveal">
+                <div class="inline-flex items-center gap-2 px-4 py-2 rounded-full bg-orange-primary/10 border border-orange-primary/20 text-orange-primary text-sm font-bold mb-6">
+                    <span class="w-2 h-2 rounded-full bg-orange-primary animate-pulse"></span>
+                    Trusted by 500+ Scaling Brands
+                </div>
+                <h1 class="text-5xl md:text-7xl font-extrabold text-white leading-tight mb-6">
+                    Get <span class="text-orange-primary">More Leads</span>, Calls & <span class="text-orange-primary">More Customers</span> With High-Converting Meta Ads
+                </h1>
+                <p class="text-lg md:text-xl text-blue-100 mb-8 max-w-lg">
+                    We help businesses generate qualified leads and consistent sales through Facebook & Instagram advertising campaigns.
+                </p>
+                <div class="flex flex-wrap gap-4">
+                    <button onclick="document.getElementById('lead-form').scrollIntoView({behavior:'smooth'})" class="px-8 py-4 bg-orange-primary hover:bg-orange-hover text-white font-bold rounded-lg transition-all text-lg shadow-lg shadow-orange-primary/20">
+                        Get Free Strategy Call
+                    </button>
+                    <button class="px-8 py-4 bg-white/5 hover:bg-white/10 text-white font-semibold rounded-lg transition-all backdrop-blur-sm border border-white/10">
+                        Chat On WhatsApp
+                    </button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-white">
+        <div class="max-w-7xl mx-auto px-6">
+            <h2 class="text-4xl font-bold text-center mb-16">Why Most Businesses Waste Money On Meta Ads</h2>
+            <div class="grid md:grid-cols-3 gap-8">
+                <!-- Data Mapping for Pain Points -->
+                <script>
+                    const pains = [
+                        {title: "No Leads", desc: "Your funnel is leaky and missing the target audience."},
+                        {title: "High CPL", desc: "Ads are bidding for the wrong attention."},
+                        {title: "Wrong Audience", desc: "Algorithm targeting is set to broad without data."},
+                        {title: "Low Conversion Rate", desc: "Creative mismatch with landing page intent."},
+                        {title: "Poor Ad Creatives", desc: "Boring ads that get scrolled past."},
+                        {title: "No Follow-Up System", desc: "Leads go cold before you even call."}
+                    ];
+                    pains.forEach(p => document.write(`
+                        <div class="p-8 rounded-2xl border border-gray-100 bg-slate-50 card-hover transition-all duration-300">
+                            <div class="w-12 h-12 bg-orange-primary/10 rounded-lg flex items-center justify-center mb-6 text-orange-primary font-bold">!</div>
+                            <h3 class="text-xl font-bold mb-2">${p.title}</h3>
+                            <p class="text-gray-600">${p.desc}</p>
+                        </div>
+                    `));
+                </script>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 bg-navy-primary text-white">
+        <div class="max-w-7xl mx-auto px-6 text-center">
+            <h2 class="text-4xl font-bold mb-16">Real Results From Real Campaigns</h2>
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-12">
+                <div class="counter" data-target="500">
+                    <div class="text-5xl font-extrabold text-orange-primary mb-2">500+</div>
+                    <div class="font-medium opacity-80">Campaigns Managed</div>
+                </div>
+                <div class="counter" data-target="10">
+                    <div class="text-5xl font-extrabold text-orange-primary mb-2">10Cr+</div>
+                    <div class="font-medium opacity-80">Ad Spend Managed</div>
+                </div>
+                <div class="counter" data-target="3">
+                    <div class="text-5xl font-extrabold text-orange-primary mb-2">3X</div>
+                    <div class="font-medium opacity-80">Average ROAS</div>
+                </div>
+                <div class="counter" data-target="40">
+                    <div class="text-5xl font-extrabold text-orange-primary mb-2">40%</div>
+                    <div class="font-medium opacity-80">Lower CPL</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="lead-form" class="py-24 bg-slate-50">
+        <div class="max-w-xl mx-auto px-6">
+            <div class="bg-white p-10 rounded-3xl shadow-xl border border-gray-100">
+                <h2 class="text-3xl font-bold text-center mb-8">Get Your Free Meta Ads Growth Plan</h2>
+                <form class="space-y-6">
+                    <input type="text" placeholder="Full Name" required class="w-full p-4 rounded-xl border border-gray-200 focus:ring-2 focus:ring-orange-primary outline-none">
+                    <input type="tel" placeholder="Phone Number" required class="w-full p-4 rounded-xl border border-gray-200 focus:ring-2 focus:ring-orange-primary outline-none">
+                    <input type="text" placeholder="Business Name" required class="w-full p-4 rounded-xl border border-gray-200 focus:ring-2 focus:ring-orange-primary outline-none">
+                    <select class="w-full p-4 rounded-xl border border-gray-200 focus:ring-2 focus:ring-orange-primary outline-none text-gray-500">
+                        <option>Monthly Ad Budget</option>
+                        <option>Below 50k</option>
+                        <option>50k - 2L</option>
+                        <option>2L+</option>
+                    </select>
+                    <button type="submit" class="w-full py-4 bg-orange-primary hover:bg-orange-hover text-white font-bold rounded-xl transition-all shadow-lg text-lg">
+                        Get My Free Growth Plan
+                    </button>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        // Cursor Follow
+        document.addEventListener('mousemove', e => {
+            const glow = document.getElementById('cursor-glow');
+            glow.style.transform = `translate(${e.clientX}px, ${e.clientY}px)`;
+        });
+
+        // Scroll Animations
+        const observer = new IntersectionObserver(entries => {
+            entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('active'); });
+        });
+        document.querySelectorAll('.reveal, section').forEach(s => {
+            s.classList.add('reveal');
+            observer.observe(s);
+        });
+
+        // Sticky CTA logic for mobile
+        const ctaBar = document.createElement('div');
+        ctaBar.className = 'fixed bottom-0 left-0 right-0 p-4 bg-navy-primary text-white md:hidden flex justify-between items-center z-50';
+        ctaBar.innerHTML = '<span class="font-bold text-sm">Need Leads?</span><button onclick="document.getElementById(\'lead-form\').scrollIntoView()" class="bg-orange-primary px-4 py-2 rounded-lg font-bold">Book Call</button>';
+        document.body.appendChild(ctaBar);
+    </script>
+</body>
+</html>
